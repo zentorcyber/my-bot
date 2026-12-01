@@ -1,1 +1,5 @@
-print("Hello! My Python file is working on the VPS.")
+import time
+
+while True:
+    print("Bot is running...", flush=True)
+    time.sleep(60)
